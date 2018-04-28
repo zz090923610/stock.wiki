@@ -28,3 +28,8 @@ The batch file would take sometime to run. To see detailed log, you can open ano
 mosquitto_sub -t "#"
 ```
 to open a MQTT instance. Also you can choose any other MQTT client you like.
+
+Downloaded data would be stored at:
+$data_root/symbol_list
+$data_root/day_quotes
+$data_root/tick_quotes
