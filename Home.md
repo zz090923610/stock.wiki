@@ -1,0 +1,5 @@
+* [How to fetch raw OHCL/Tick data]()
+* [How to do candle stick shape analysis]()
+* [How to automate everything]()
+* [Difference between control batch file and pre-proc script file]()
+* [how to use your own models]()
