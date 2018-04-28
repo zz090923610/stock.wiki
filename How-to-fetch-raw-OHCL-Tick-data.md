@@ -30,6 +30,6 @@ mosquitto_sub -t "#"
 to open a MQTT instance. Also you can choose any other MQTT client you like.
 
 Downloaded data would be stored at:
-$data_root/symbol_list
-$data_root/day_quotes
-$data_root/tick_quotes
+* $data_root/symbol_list
+* $data_root/day_quotes
+* $data_root/tick_quotes
